@@ -10,7 +10,7 @@ async function retornaBD(arquivo: string): Promise<Array<any>>
 }
 
 async function armazenaBD(arquivo: string, dados: any) {
-    const dbPath = path.join(process.cwd(), 'src', 'app', 'bd', arquivo);
+    const dbPath = path.join(process.cwd(), 'src', 'app', 'db', arquivo);
     await fs.writeFile(dbPath, JSON.stringify(dados, null, 2));
 }
 

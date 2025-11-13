@@ -3,7 +3,7 @@ import Pokemon from "../ui/pokemon-card";
 import ConexaoBD from "@/libs/conexao-bd";
 import "@/app/styles/dashboard.css";
 
-const bd: string = 'pokemon-bd.json';
+const bd: string = 'pokemon-db.json';
 
 export default async function DisplayPokemon(){
     

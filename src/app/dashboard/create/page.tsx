@@ -45,13 +45,14 @@ export default function CreatePokemon() {
                 </section>
                 <section>
                     <input 
-                        type="image"
+                        type="text"
                         name="img"
                         id="img"
                         placeholder="imagem do pokemon"
                         aria-label="imagem do pokemon"
                     />
                 </section>
+                <button>Adicionar</button>
             </form>
         </section>
     )
