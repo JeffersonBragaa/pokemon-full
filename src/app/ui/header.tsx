@@ -1,6 +1,7 @@
 import { headers } from "next/headers";
 import Image from "next/image";
 import pokemonLogo from 'public/pokemon-logo.png'
+import '../styles/header.css';
 export default function Header(){
     return(
         <header>

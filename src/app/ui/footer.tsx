@@ -1,6 +1,7 @@
 import bulbasaur from 'public/bulbasaur.png'
 import Image from 'next/image'
 import '@/app/styles/footer.css';
+import '../styles/footer.css';
 export default function Footer(){
 
     return(

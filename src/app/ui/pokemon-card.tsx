@@ -1,8 +1,9 @@
 import Image from "next/image";
-import '@/app/styles/pokemon-card.css';
+import '../styles/pokemon-card.css';
 import Link from "next/link";
 import ConexaoBD from "@/libs/conexao-bd";
 import { redirect } from "next/navigation";
+import EditPokemon from "../dashboard/edit/page";
 export interface PokemonProps{
     id: string,
     nome: string,
@@ -12,7 +13,7 @@ export interface PokemonProps{
 
 
 export default function Pokemon(props: PokemonProps){
-    
+        
     const deletePokemon = async () => {
         'use server'
         const bd : string = 'pokemon-db.json';
@@ -39,7 +40,7 @@ export default function Pokemon(props: PokemonProps){
             />
             <p>{props.descricao}</p>
             <div className="pokemon-buttons-container">
-                <Link href={`/dashbord/edit/${props.id}`} id="btn-edit">Editar</Link>
+                <Link href={`/dashboard/edit?id=${props.id}`}>Editar</Link>
                 <form action={deletePokemon}>
                     <button id="bnt-delete">Deletar</button>
                 </form>

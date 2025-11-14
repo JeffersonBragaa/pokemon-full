@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Montserrat } from "next/font/google";
-import "./globals.css";
+import '../app/globals.css';
 import Footer from "./ui/footer";
 import Header from "./ui/header";
 
