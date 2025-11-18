@@ -5,15 +5,15 @@ import '../styles/header.css';
 export default function Header(){
     return(
         <header>
-            <section className="section">
+            <section className="header__container">
                 
                 <Image 
                     src={pokemonLogo}
                     alt="Logo pokemon"
-                    className="Img-logo"
+                    className="header__logo"
                 />
                 <nav>
-                    <ul className="ul-rigth-side">
+                    <ul className="header__navigation">
                         <li><a href="">poke api</a></li>
                         <li><a href="">Pagina inicial</a></li>
                     </ul>

@@ -6,22 +6,26 @@ export default function Footer(){
 
     return(
         <footer>
-            <section className='footer'>
+            <section className='footer-images'>
                 <Image
                     src={bulbasaur}
                     alt="bubasauro"
+                    className="img-footer"
                 />
                 <Image
                     src={bulbasaur}
                     alt="bubasauro"
+                    className="img-footer"
                 />
                 <Image
                     src={bulbasaur}
                     alt="bubasauro"
+                    className="img-footer"
                 />
                 <Image
                     src={bulbasaur}
                     alt="bubasauro"
+                    className="img-footer"
                 />
             </section>
             <section>

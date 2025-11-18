@@ -1,7 +1,6 @@
 import Image from "next/image";
-import pokeLogo from 'public/pokemon-logo.png';
 import userIcon from 'public/user.png';
-import padLock from 'public/padlock.png';
+import padLock from "public/padlock.png";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 
@@ -16,18 +15,11 @@ export default function Login(){
     
     return(
         <form action={loginAction} className="login-form">
-            <div>
-                <Image 
-                    src={pokeLogo}
-                    alt='logo pokemon'
-                    className=""
-                />
-            </div>
-            <div>
-                <section className="user-input">
+            <div className="login-form__inputs">
+                <section className="input-field">
                     <Image 
                         src={userIcon}
-                        alt="icone"
+                        alt="icone de usuário"
                     />
                     <input type="email" 
                         name="email"
@@ -35,26 +27,24 @@ export default function Login(){
                         placeholder="Email"
                         aria-label="Email"
                     />
-
                 </section>
-                <section className="user-input">
+                <section className="input-field">
                     <Image 
                         src={padLock}
                         alt="icone de senha"
                     />
-                    <input type="ptext" 
+                    <input type="password" 
                         name="senha"
                         id="senha"
                         placeholder="Senha"
                         aria-label="Senha"
                     />
-
                 </section>
             </div>
-            <button>Entrar</button>
+            <button className="login-form__submit">Entrar</button>
 
-            <div className="link-cadastrar">
-                Não tem conta? Clique <Link href='/create' className="btn-crair-conta">aqui</Link>
+            <div className="login-form__register">
+                Não tem conta? Clique <Link href='/create' className="register-link">aqui</Link>
             </div>
         </form>
     )

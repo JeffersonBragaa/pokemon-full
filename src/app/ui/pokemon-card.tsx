@@ -30,7 +30,7 @@ export default function Pokemon(props: PokemonProps){
     }
     
     return(
-        <div className="pokemonCard">
+        <div className="pokemon-card">
             <h2>{props.nome}</h2>
             <Image 
                 src={props.img}
@@ -39,10 +39,10 @@ export default function Pokemon(props: PokemonProps){
                 height={200}
             />
             <p>{props.descricao}</p>
-            <div className="pokemon-buttons-container">
-                <Link href={`/dashboard/edit?id=${props.id}`}>Editar</Link>
+            <div className="pokemon-card__buttons">
+                <Link href={`/dashboard/edit?id=${props.id}`} className="pokemon-card__edit">Editar</Link>
                 <form action={deletePokemon}>
-                    <button id="bnt-delete">Deletar</button>
+                    <button className="pokemon-card__delete">Deletar</button>
                 </form>
             </div>
         </div>
