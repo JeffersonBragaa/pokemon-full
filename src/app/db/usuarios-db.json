@@ -1,3 +1,12 @@
 [
-
+  {
+    "id": "32672679-6166-48ac-bc89-1b5d5a25b18e",
+    "email": "je@gmail.com",
+    "senha": "$2b$10$bbml54FitdWruv5IvJRkNe4BgJG5KLl8xlQSyLdulx6/3.YDWoyba"
+  },
+  {
+    "id": "cc1f8a06-af69-4fa2-8b2a-d5edf0004d1b",
+    "email": "duarda@gmail.com",
+    "senha": "$2b$10$8rnx3c9lb9WAUivvKQFiAuRenjRtWvbp5s9QOxk2hjKuyHHDbG486"
+  }
 ]

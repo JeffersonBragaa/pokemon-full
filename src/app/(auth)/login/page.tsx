@@ -6,6 +6,11 @@ import { redirect } from "next/navigation";
 
 import '@/app/styles/login.css';
 
+export interface loginCredenciais{
+    email: string, 
+    senha: string
+}
+
 export default function Login(){
     
     const loginAction = async () =>{

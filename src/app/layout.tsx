@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { Montserrat } from "next/font/google";
-import '../app/globals.css';
+import "../app/globals.css";
 import Footer from "./ui/footer";
 import Header from "./ui/header";
+import { Toaster } from "react-hot-toast";   // ✔️ corrigido
 
 const montserrat = Montserrat({ subsets: ["latin"] });
 
@@ -19,9 +20,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={montserrat.className}>
-        <Header/>
+        <Header />
         {children}
         <Footer />
+        <Toaster position="top-right" /> {/* ✔️ agora funciona */}
       </body>
     </html>
   );
