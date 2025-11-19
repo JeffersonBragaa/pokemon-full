@@ -37,7 +37,7 @@ export async function validaCredencias(data: loginCredenciais) {
     const email = data.email; 
     const senha = data.senha;
 
-    const usuariosDB = await ConexaoBD.armazenaBD('usuarios-db.json'); 
+    const usuariosDB = await ConexaoBD.retornaBD('usuarios-db.json'); 
 
     const user =  usuariosDB.find(u => u.email === email)
 

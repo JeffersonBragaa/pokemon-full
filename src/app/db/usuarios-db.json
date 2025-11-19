@@ -8,5 +8,15 @@
     "id": "cc1f8a06-af69-4fa2-8b2a-d5edf0004d1b",
     "email": "duarda@gmail.com",
     "senha": "$2b$10$8rnx3c9lb9WAUivvKQFiAuRenjRtWvbp5s9QOxk2hjKuyHHDbG486"
+  },
+  {
+    "id": "3864c6dd-d94e-4ee6-bd21-cec48fbb2a1d",
+    "email": "a@a.com",
+    "senha": "$2b$10$YbmRYaDzYNmbWeI.yrn5BuPpU5UQ/dMDQi0UBscz/D3m5JI5JcfTC"
+  },
+  {
+    "id": "d53b31c3-7727-4b2e-b207-be1b51835d1d",
+    "email": "b@b.com",
+    "senha": "$2b$10$KO4BM9ZAgXvM3rA9LA6MiO3C.mUFeekcoEnfBP0ecfuMZWarpIemG"
   }
 ]
